@@ -1,0 +1,12 @@
+[
+  {"code": "CS101", "title": "Programming Fundamentals", "credits": 4, "requires": [], "teaches": ["python"], "aliases": ["programming"]},
+  {"code": "CS102", "title": "Data Structures", "credits": 4, "requires": ["CS101"], "teaches": ["dsa"], "aliases": ["dsa", "data structure"]},
+  {"code": "CS201", "title": "Database Management Systems", "credits": 3, "requires": ["CS102"], "teaches": ["sql"], "aliases": ["dbms", "database", "databases"]},
+  {"code": "CS202", "title": "Operating Systems", "credits": 3, "requires": ["CS102"], "teaches": ["linux"], "aliases": ["os", "operating system"]},
+  {"code": "CS301", "title": "Machine Learning", "credits": 4, "requires": ["CS102", "MA201"], "teaches": ["ml"], "aliases": ["ml"]},
+  {"code": "CS302", "title": "Cloud Computing", "credits": 3, "requires": ["CS202"], "teaches": ["cloud"], "aliases": ["cloud"]},
+  {"code": "CS401", "title": "Deep Learning", "credits": 4, "requires": ["CS301"], "teaches": ["dl"], "aliases": ["dl", "neural networks"]},
+  {"code": "MA101", "title": "Calculus", "credits": 4, "requires": [], "teaches": [], "aliases": ["calculus", "maths"]},
+  {"code": "MA201", "title": "Probability and Statistics", "credits": 3, "requires": ["MA101"], "teaches": ["statistics"], "aliases": ["statistics", "probability", "stats"]},
+  {"code": "HS101", "title": "Communication Skills", "credits": 2, "requires": [], "teaches": ["communication"], "aliases": ["communication"]}
+]

@@ -1,0 +1,15 @@
+{
+  "paths": [
+    {"id": "PATH_DS", "title": "Data Scientist", "domain": "data", "min_cgpa": 7.5, "skills": ["python", "sql", "ml", "statistics"], "aliases": ["data scientist", "data science"]},
+    {"id": "PATH_MLE", "title": "ML Engineer", "domain": "ai", "min_cgpa": 8.0, "skills": ["python", "ml", "dl", "docker"], "aliases": ["ml engineer", "machine learning engineer", "ai engineer"]},
+    {"id": "PATH_SDE", "title": "Software Developer", "domain": "software", "min_cgpa": 6.5, "skills": ["python", "dsa", "git", "sql"], "aliases": ["software developer", "software engineer", "sde", "developer"]},
+    {"id": "PATH_CLOUD", "title": "Cloud / DevOps Engineer", "domain": "cloud", "min_cgpa": 7.0, "skills": ["linux", "docker", "cloud", "git"], "aliases": ["devops", "cloud engineer", "cloud"]},
+    {"id": "PATH_DA", "title": "Data Analyst", "domain": "data", "min_cgpa": 6.0, "skills": ["sql", "excel", "python"], "aliases": ["data analyst", "analyst"]}
+  ],
+  "companies": [
+    {"id": "CO_ALPHA", "name": "AlphaTech Systems", "min_cgpa": 7.5},
+    {"id": "CO_NOVA", "name": "TechNova", "min_cgpa": 7.0},
+    {"id": "CO_DATA", "name": "DataWorks Analytics", "min_cgpa": 8.0},
+    {"id": "CO_HUB", "name": "StartupHub", "min_cgpa": 6.0}
+  ]
+}
